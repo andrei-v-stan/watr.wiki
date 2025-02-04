@@ -1,6 +1,4 @@
 <div align="center">
-
-  <img src="src/assets/Logo.png" alt="logo" width="250" height="auto" />
   <h1>Web Data Commons Analyzer</h1>
 
 <p>
@@ -362,6 +360,7 @@ See [LICENSE](https://github.com/andrei-v-stan/watr/blob/main/LICENSE) for more 
 ## :bookmark: Acknowledgements
 
 - README: [Awesome README](https://github.com/matiassingers/awesome-readme) | [Shields.io](https://shields.io/) | [Emoji Cheat Sheet](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md#travel--places)
+Tags: #infoiasi #wade #web #project
 
 
 
